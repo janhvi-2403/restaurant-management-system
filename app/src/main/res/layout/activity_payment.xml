@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Payment Options"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#3B2072"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay with Cash"
+        android:background="@drawable/button_bg"
+        android:textColor="#FFFFFF"
+        android:padding="10dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay with Card"
+        android:background="@drawable/button_bg"
+        android:textColor="#FFFFFF"
+        android:padding="10dp"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
